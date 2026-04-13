@@ -1,0 +1,21 @@
+Package: ordinalGOF
+Title: Goodness-of-Fit Tests for Ordinal Regression Models
+Version: 0.1.0
+Authors@R: c(
+    person("Oluwafunto", "Aladekomo", email = "oluwafunto.a.aladekomo@uth.tmc.edu", role = c("aut", "cre")),
+    person("Evan", "Kwiatkowski", email = "Evan.K.Kwiatkowski@uth.tmc.edu", role = "aut"))
+Description: Provides goodness-of-fit tests for ordinal regression models,
+    including the Fagerland-Hosmer ordinal test, reproducing same output as Stata.
+    Supports polr(), vglm(), and binary glm() models.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    dplyr,
+    magrittr,
+    MASS,
+    VGAM
+Suggests: 
+    spelling
+Language: en-US
